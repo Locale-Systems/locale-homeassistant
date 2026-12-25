@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.0
+
+- Deleting a device in Home Assistant removes it from the hub (LOC-64) (#205)
+- The hub forgets the devices the owner removed on the phone (LOC-64) (#206)
+
 ## 0.17.2
 
 - The owner's phone can unlock the setup page (LOC-63) (#204)

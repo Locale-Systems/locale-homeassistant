@@ -348,7 +348,7 @@ a named volume in compose). Notable files:
 | `ha_root_spki.der` | installation Root SPKI (from the grant) |
 | `ha_issuer_cert.jws`, `relay_issuer_cert.jws` | Root-signed Issuer certs |
 | `ha_server_cert.der` | Root-signed server TLS leaf |
-| `adopted_devices.json` | adopted-device store |
+| `adopted_devices.json` | adopted-device store (deleting an offline device in Home Assistant removes it here too) |
 | `telemetry/` | local telemetry store + forward queue |
 | `setup_ui_cert.pem`, `setup_ui_key.pem` | standalone only: the setup page's own HTTPS certificate |
 | `setup-ui-codes/` | standalone only: unspent one-time sign-in codes (by hash) |
