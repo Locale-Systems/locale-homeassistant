@@ -15,7 +15,7 @@
 # single source of truth.
 name: Locale
 slug: locale_ha_addon
-version: "0.18.0"
+version: "0.18.1"
 description: >-
   Locale hub for Home Assistant — holds the platform connection and HA's
   signing key, discovers Locale devices on the LAN, serves them time, and
@@ -46,6 +46,8 @@ host_network: true
 # signs the caller in. Under Supervisor the add-on therefore answers only
 # requests from the Supervisor's ingress proxy (172.30.32.2) and refuses the
 # rest (internal/setupui/ingress.go, LOC-63): the panel is the only way in.
+# One exception: the chemistry lab's read-only view, GET /lab/, also answers
+# the hub's own subnet, with no sign-in (LOC-362).
 ingress: true
 ingress_port: 8088
 panel_icon: mdi:link-variant

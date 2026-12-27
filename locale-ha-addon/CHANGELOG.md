@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.1
+
+- ci: move actions off Node 20 (#207)
+- The hub's own subnet can read the chemistry lab under Supervisor (LOC-362) (#208)
+
 ## 0.18.0
 
 - Deleting a device in Home Assistant removes it from the hub (LOC-64) (#205)

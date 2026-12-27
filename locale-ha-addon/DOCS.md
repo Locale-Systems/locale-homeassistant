@@ -98,9 +98,10 @@ short-passcode PAKE.
 
 1. **Open the setup page.** Under Supervisor, open the **Locale Pairing**
    panel in the HA sidebar (served over ingress, so HA-admin auth is free —
-   no host or port to type). Under Supervisor the panel is the only way in:
-   the setup port answers nothing that did not come through Home Assistant,
-   so `http://<host>:8088/` from another machine gets a refusal.
+   no host or port to type). Under Supervisor the panel is the only way to
+   this page: `http://<host>:8088/` from another machine gets a refusal. (The
+   chemistry lab's read-only pages are the one thing that port shows your
+   network: see **Water chemistry** below.)
    Standalone, browse to the add-on host directly over HTTPS on the setup
    port (e.g. `https://locale.local:8088/`, advertised over mDNS). The page
    opens locked: see **Signing in to a standalone hub** below.
@@ -328,10 +329,14 @@ hardness are not recorded — WaterGuru computes them from the others.)
 readings, a chart per run, and a **Readings** table of every reading it
 holds — including the ones the device did not take, and any it set aside,
 with the reason. Open it with **Open chemistry lab** on the Locale Pairing
-panel (it opens in a new tab). Under Supervisor that is the only way to it,
-behind your Home Assistant sign-in. Standalone it is at the hub's own address
-(`https://<host>:8088/lab/`), with no sign-in. The lab is read-only: nothing
-in it changes the device.
+panel (it opens in a new tab). It is also at the hub's own address, with no
+sign-in: `http://<host>:8088/lab/` under Supervisor, and
+`https://<host>:8088/lab/` standalone. `/lab/advisory.json` there is the
+latest conclusion for a script to read. Under Supervisor that address answers
+only devices on the hub's own network (IPv4), so anyone on that network, a
+guest on the same subnet included, can read your pool's readings and logged
+doses. The lab is read-only: nothing in it changes the device, and it shows no
+account or password.
 
 ---
 
