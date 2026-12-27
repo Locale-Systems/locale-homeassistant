@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.2
+
+- The lab records the water temperature it was dropping (LOC-221) (#209)
+- Chem lab: judge the pool by its own delivery scale and the day's sun (LOC-221) (#210)
+
 ## 0.18.1
 
 - ci: move actions off Node 20 (#207)
