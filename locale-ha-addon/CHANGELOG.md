@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.5
+
+- Chem lab: a new pool volume corrects the pool instead of stopping its estimates (LOC-373) (#213)
+
 ## 0.18.4
 
 - Chem lab: a pool is the body of water, not the flowsense that watches it (LOC-372) (#212)
