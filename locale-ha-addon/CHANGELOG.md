@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.3
+
+- Chem lab: an upgrade to other estimators runs once, without waiting for a reading (LOC-221) (#211)
+
 ## 0.18.2
 
 - The lab records the water temperature it was dropping (LOC-221) (#209)
