@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.4
+
+- Chem lab: a pool is the body of water, not the flowsense that watches it (LOC-372) (#212)
+
 ## 0.18.3
 
 - Chem lab: an upgrade to other estimators runs once, without waiting for a reading (LOC-221) (#211)
