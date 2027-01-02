@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.0
+
+- relay: pass Device State reads through the hub (LOC-350) (#214)
+
 ## 0.18.5
 
 - Chem lab: a new pool volume corrects the pool instead of stopping its estimates (LOC-373) (#213)
